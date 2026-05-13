@@ -1,21 +1,22 @@
-# Next.js template
+# cosmo-components
 
-This is a Next.js template with shadcn/ui.
+Next.js app with full [shadcn/ui](https://ui.shadcn.com) (radix-maia) components, a gallery page at `/`, and a custom pink–purple theme (VT323).
 
-## Adding components
-
-To add components to your app, run the following command:
+## Develop
 
 ```bash
-npx shadcn@latest add button
+npm install
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+## Add more UI blocks
 
-## Using components
+```bash
+npx shadcn@latest add <component>
+```
 
-To use the components in your app, import them as follows:
+## Use a component
 
 ```tsx
-import { Button } from "@/components/ui/button";
+import { Button } from "@/components/ui/button"
 ```
