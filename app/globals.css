@@ -48,85 +48,131 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
-    --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.708 0 0);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.708 0 0);
+    /* Light: holo-terminal — 霓虹紫参考 #BF5AF2 */
+    --background: oklch(0.97 0.02 268);
+    --foreground: oklch(0.2 0.07 285);
+    --card: oklch(0.99 0.015 268);
+    --card-foreground: oklch(0.2 0.07 285);
+    --popover: oklch(0.99 0.02 275);
+    --popover-foreground: oklch(0.2 0.07 285);
+    --primary: oklch(0.54 0.27 312);
+    --primary-foreground: oklch(0.99 0.01 268);
+    --secondary: oklch(0.93 0.045 305);
+    --secondary-foreground: oklch(0.42 0.2 312);
+    --muted: oklch(0.93 0.03 275);
+    --muted-foreground: oklch(0.45 0.06 300);
+    --accent: oklch(0.92 0.055 308);
+    --accent-foreground: oklch(0.42 0.2 312);
+    --destructive: oklch(0.55 0.26 25);
+    --border: oklch(0.55 0.12 200 / 0.28);
+    --input: oklch(0.55 0.1 260 / 0.22);
+    --ring: oklch(0.56 0.26 312);
+    --chart-1: oklch(0.54 0.27 312);
+    --chart-2: oklch(0.55 0.16 195);
+    --chart-3: oklch(0.62 0.18 145);
+    --chart-4: oklch(0.58 0.2 300);
+    --chart-5: oklch(0.65 0.16 95);
+    --radius: 0.5rem;
+    --sidebar: oklch(0.96 0.025 275);
+    --sidebar-foreground: oklch(0.22 0.07 285);
+    --sidebar-primary: oklch(0.54 0.27 312);
+    --sidebar-primary-foreground: oklch(0.99 0.01 268);
+    --sidebar-accent: oklch(0.92 0.055 305);
+    --sidebar-accent-foreground: oklch(0.38 0.19 312);
+    --sidebar-border: oklch(0.55 0.12 200 / 0.25);
+    --sidebar-ring: oklch(0.56 0.26 312);
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(1 0 0 / 10%);
-    --sidebar-ring: oklch(0.556 0 0);
+    /* Dark: 青色主色 + 图二霓虹紫 (#BF5AF2, hue ~312) */
+    --background: oklch(0.1 0.05 285);
+    --foreground: oklch(0.93 0.04 200);
+    --card: oklch(0.14 0.055 285);
+    --card-foreground: oklch(0.94 0.03 200);
+    --popover: oklch(0.13 0.06 288);
+    --popover-foreground: oklch(0.94 0.03 200);
+    --primary: oklch(0.78 0.18 195);
+    --primary-foreground: oklch(0.12 0.05 285);
+    --secondary: oklch(0.28 0.12 305);
+    --secondary-foreground: oklch(0.7 0.23 312);
+    --muted: oklch(0.17 0.04 280);
+    --muted-foreground: oklch(0.62 0.08 300);
+    --accent: oklch(0.24 0.11 308);
+    --accent-foreground: oklch(0.7 0.23 312);
+    --destructive: oklch(0.63 0.28 18);
+    --border: oklch(0.55 0.16 195 / 0.35);
+    --input: oklch(0.2 0.06 285 / 0.85);
+    --ring: oklch(0.76 0.17 195);
+    --chart-1: oklch(0.78 0.18 195);
+    --chart-2: oklch(0.7 0.23 312);
+    --chart-3: oklch(0.82 0.16 95);
+    --chart-4: oklch(0.72 0.2 145);
+    --chart-5: oklch(0.58 0.18 300);
+    --sidebar: oklch(0.12 0.055 288);
+    --sidebar-foreground: oklch(0.93 0.04 200);
+    --sidebar-primary: oklch(0.78 0.18 195);
+    --sidebar-primary-foreground: oklch(0.12 0.05 285);
+    --sidebar-accent: oklch(0.24 0.11 308);
+    --sidebar-accent-foreground: oklch(0.7 0.23 312);
+    --sidebar-border: oklch(0.55 0.14 200 / 0.3);
+    --sidebar-ring: oklch(0.76 0.17 195);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
-    }
-  body {
-    @apply bg-background text-foreground;
-    }
-  button:not(:disabled), [role="button"]:not(:disabled) {
-    cursor: pointer;
-    }
+    scrollbar-color: color-mix(in oklch, var(--primary) 45%, transparent)
+      color-mix(in oklch, var(--muted) 80%, transparent);
+  }
+
   html {
     @apply font-sans;
-    }
+  }
+
+  body {
+    @apply bg-background text-foreground min-h-svh antialiased;
+  }
+
+  html:not(.dark) body {
+    background-image:
+      radial-gradient(
+        ellipse 100% 70% at 50% -15%,
+        oklch(0.62 0.22 312 / 0.14),
+        transparent 55%
+      ),
+      linear-gradient(oklch(0.5 0.12 200 / 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.5 0.12 200 / 0.06) 1px, transparent 1px);
+    background-size: auto, 28px 28px, 28px 28px;
+  }
+
+  html.dark body {
+    background-image:
+      radial-gradient(
+        ellipse 110% 65% at 50% -10%,
+        oklch(0.48 0.24 312 / 0.24),
+        transparent 58%
+      ),
+      radial-gradient(
+        ellipse 80% 50% at 100% 100%,
+        oklch(0.4 0.15 195 / 0.12),
+        transparent 50%
+      ),
+      linear-gradient(oklch(0.55 0.14 195 / 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, oklch(0.55 0.14 195 / 0.07) 1px, transparent 1px);
+    background-size: auto, auto, 36px 36px, 36px 36px;
+  }
+
+  ::selection {
+    background: oklch(0.58 0.22 312 / 0.38);
+    color: inherit;
+  }
+
+  html.dark ::selection {
+    background: oklch(0.55 0.23 312 / 0.48);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
 }
